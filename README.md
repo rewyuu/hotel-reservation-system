@@ -1,17 +1,17 @@
 ## Hotel Reservation System
 
 ## Stack used
--Laravel
--filamentphp
--package managers: composer and npm
--tailwindcss and daisyUI
--mysql from xampp
+* Laravel
+* filamentphp
+* package managers: composer and npm
+* tailwindcss and daisyUI
+* mysql from xampp
 
 
 ## Installation
--clone the repo
--cd minos-hotel
--composer install
--npm install
+* clone the repo
+* cd hotel-reservation-system
+* composer install
+* npm install
 
 - if everything worked u can type npm run dev to compile the frontend then php artisan serve for backend
