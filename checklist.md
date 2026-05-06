@@ -1,0 +1,3 @@
+node
+composer
+tailwind
